@@ -1,0 +1,224 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+/* Estilização do Topo */
+.topo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    background-color: #F5F1EB;
+}
+
+.img-logo img{
+    width: 150px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.links ul{
+    list-style: none;;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px;
+}
+
+.links ul li a{
+    text-decoration: none;
+    color: #1F2E44;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.links ul li a:hover{
+    color: #B59A5B;
+}
+
+
+/* Conteúdo */
+#sobre {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #D7DBE6;
+}
+
+.banner img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.apresentacao h1 {
+    font-size: 2em;
+    color: #1F2E44;
+    margin-bottom: 5px;
+}
+
+.apresentacao h2 {
+    font-size: 1.3em;
+    color: #B59A5B;
+    margin-bottom: 30px;
+}
+
+.apresentacao img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.apresentacao p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #333;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+.apresentacao p span {
+    font-weight: bold;
+}
+
+
+/* Serviços */
+
+#servicos {
+    background-color: #F5F1EB;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#servicos h2 {
+    color: #1F2E44;
+    font-size: 2em;
+    margin-bottom: 25px;
+}
+
+#servicos p {
+    color: #333;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+}
+
+.lista-servicos ul li {
+    margin-bottom: 10px;
+    font-size: 1em;
+    color: #1F2E44;
+    text-align: left;
+}
+
+.lista-servicos{
+    display: flex;
+    justify-content: center;;
+}
+
+
+/* Sobre Nós */
+#sobre-nos{
+    background-color: #D7DBE6;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#sobre-nos h2 {
+    color: #1F2E44;
+    font-size: 2em;
+    margin-bottom: 25px;
+}
+
+#sobre-nos img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#sobre-nos p {
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 17px;
+}
+
+#sobre-nos p span{
+    font-weight: bold;
+    color: #1F2E44;
+}
+
+
+
+/* Contato */
+#contato {
+    background-color: #F5F1EB;
+    padding: 60px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contato a{
+    text-decoration: none;
+    color: #344e74;
+}
+
+#contato h2 {
+    color: #1F2E44;
+    font-size: 2em;
+    margin-bottom: 25px;
+}
+
+.info p{
+    color: #333;
+    max-width: 900px;
+    font-size: 17px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    background-color: #D7DBE6;
+    padding: 20px 10px;
+}
+
+.info p span {
+    font-weight: bold;
+    color: #1F2E44;
+}
+
+.info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info ul li a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #f3cf9a;
+    color: #1F2E44;
+    padding: 12px 10px;
+    font-weight: 600;
+    font-size: 18px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.info ul li {
+    margin-bottom: 2px;
+}
+
+.info ul li a:hover {
+    background-color: #e5b96d;
+    color: #fff;
+}
